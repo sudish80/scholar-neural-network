@@ -1,0 +1,19 @@
+{
+  "transcripts": [],
+  "papers": [],
+  "books": [],
+  "images": [],
+  "datasets": [],
+  "vocab_size": 30,
+  "domain_distribution": {
+    "General": 6
+  },
+  "per_domain_books": {
+    "physics": 0,
+    "chemistry": 0,
+    "biology": 0,
+    "computer_science": 0,
+    "psychology": 0
+  },
+  "elapsed_seconds": 6595.4982187747955
+}
